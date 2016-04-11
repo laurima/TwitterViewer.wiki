@@ -1,11 +1,19 @@
-#1. Installation
-- Requires .NET 4.5
-#2. Information about the program
-## Features
-- Login to program with own twitter user
-- listaa toteuttamatta jääneet toiminnalliset vaatimukset
-- listaa toiminnallisuus joka toteuttiin ohi/yli alkuperäisten vaatimusten
-- listaa ei-toiminnalliset vaatimukset sekä mahdolliset reunaehdot/rajoitukset
+## 1. Installation
+Requires .NET 4.5
+## 2. Information about the program
+### Features
+- Login to program with own twitter account
+- View twitter homeline feed
+- View tweets by specific user from followed users list
+
+### Unimplemented features
+- Add and remove categories
+- Sort followed accounts to categories
+- View twitter feed based on categories
+
+### Nonfunctional requirements and border conditions
+- Twitter api limits creates unsolved border conditions for using the program (Listing followed users with their screennames and profile pictures)
+
 3. Kuvaruutukaappaukset tärkeimmistä käyttöliittymistä + lyhyet käytöohjeet jollei "ilmiselvää"
 4. Ohjelman tarvitsemat /mukana tulevat tiedostot/tietokannat
 - laita tarvittaessa mukaan tietokannan luontiskriptit ja testidatan lisäysskriptit
