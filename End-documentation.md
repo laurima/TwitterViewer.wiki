@@ -1,9 +1,8 @@
-1. Asennus
-- Järjestelmävaatimukset
-- mitä asioita tehtävä ja huomioitava asennuksessa
-- oletushakemistojen asettaminen
-2. Tietoa ohjelmasta (mitä tekee, miksi etc)
-- listaa toteutetut toiminnalliset vaatimukset
+#1. Installation
+- Requires .NET 4.5
+#2. Information about the program
+## Features
+- Login to program with own twitter user
 - listaa toteuttamatta jääneet toiminnalliset vaatimukset
 - listaa toiminnallisuus joka toteuttiin ohi/yli alkuperäisten vaatimusten
 - listaa ei-toiminnalliset vaatimukset sekä mahdolliset reunaehdot/rajoitukset
