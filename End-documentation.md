@@ -2,7 +2,7 @@
 
 Requires .NET 4.5
 
-## 2. Information about the program
+## 2. Information about the application
 
 ### Features
 
@@ -18,7 +18,7 @@ Requires .NET 4.5
 
 ### Architecture
 
-- Program uses three layer architecture. (UI, BL, DB)
+- Application uses three layer architecture. (UI, BL, DB)
 
 ### External libraries
 
@@ -26,13 +26,13 @@ Requires .NET 4.5
 - Newtonsoft's Json.NET library (to serialize and deserialize JSON files).
 
 ### Nonfunctional requirements and border conditions
-- Twitter api limits creates unsolved border conditions for using the program (Listing followed users with their screennames and profile pictures)
+- Twitter api limits creates unsolved border conditions for using the application (Listing followed users with their screennames and profile pictures)
 
 ## 3. Screenshots
 
-## 4. Ohjelman tarvitsemat /mukana tulevat tiedostot/tietokannat
-laita tarvittaessa mukaan tietokannan luontiskriptit ja testidatan lisäysskriptit
-Huomioitavaa käytössä
+## 4. Required files
+
+- Application will create required files without need of user's interaction.
 
 ## 5. Known problems and bugs
 
