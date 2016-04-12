@@ -16,6 +16,15 @@ Requires .NET 4.5
 - Sort followed accounts to categories
 - View twitter feed based on categories
 
+### Architecture
+
+- Program uses three layer architecture. (UI, BL, DB)
+
+### External libraries
+
+- Unofficial version of TweetSharp library (to communicate with twitter api).
+- Newtonsoft's Json.NET library (to serialize and deserialize JSON files).
+
 ### Nonfunctional requirements and border conditions
 - Twitter api limits creates unsolved border conditions for using the program (Listing followed users with their screennames and profile pictures)
 
