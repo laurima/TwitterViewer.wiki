@@ -1,12 +1,17 @@
 ## 1. Installation
+
 Requires .NET 4.5
+
 ## 2. Information about the program
+
 ### Features
+
 - Login to program with own twitter account
 - View twitter homeline feed
 - View tweets by specific user from followed users list
 
 ### Unimplemented features
+
 - Add and remove categories
 - Sort followed accounts to categories
 - View twitter feed based on categories
@@ -14,11 +19,38 @@ Requires .NET 4.5
 ### Nonfunctional requirements and border conditions
 - Twitter api limits creates unsolved border conditions for using the program (Listing followed users with their screennames and profile pictures)
 
-3. Kuvaruutukaappaukset tärkeimmistä käyttöliittymistä + lyhyet käytöohjeet jollei "ilmiselvää"
-4. Ohjelman tarvitsemat /mukana tulevat tiedostot/tietokannat
-- laita tarvittaessa mukaan tietokannan luontiskriptit ja testidatan lisäysskriptit
--  Huomioitavaa käytössä
-5. Tiedossa olevat ongelmat ja bugit sekä jatkokehitysideat
-6. Toteuttamiseen kulunut aika tunteina yhteensä ja tekijöittäin
-7. Analyysi: mitä opittu, mitkä olivat suurimmat haasteet, mitä kannattaisi tutkia/opiskella lisää jne
-8. Tekijät ja tekijöiden perusteltu ehdotus pisteistä ryhmälle ja jos ryhmässä kaksi tekijää niin ehdotus pisteistä kummallekin tekijälle. *
+## 3. Screenshots
+
+## 4. Ohjelman tarvitsemat /mukana tulevat tiedostot/tietokannat
+laita tarvittaessa mukaan tietokannan luontiskriptit ja testidatan lisäysskriptit
+Huomioitavaa käytössä
+
+## 5. Known problems and bugs
+
+- Twitter api limit handlings
+
+## 6. Improvement ideas for the future
+
+- UI design
+- Possibility to remove followed users
+
+## 7. Time spent on the project
+
+- Sami: ~40 hours
+- Lauri: ~40 hours
+- Total: ~80 hours
+
+## 8. Learnings and challenges
+
+- First challenge was learn to add external library to the project and then use it
+
+## 9. Developers and suggested points for the group
+
+### Developers
+
+- Sami Autio, H8543
+- Lauri Mäkinen, H9142
+
+### Points
+
+- 
