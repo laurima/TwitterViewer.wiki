@@ -42,6 +42,7 @@ Requires .NET 4.5
 
 - UI design
 - Possibility to remove followed users
+- Show feed by category logic could be improved
 
 ## 7. Time spent on the project
 
