@@ -41,6 +41,8 @@ Requires .NET 4.5
 ## 5. Known problems and bugs
 
 - Twitter api limit handlings
+- User should not be allowed to be added to same category multiple times
+  * if user is the same category multiple times all tweets by that user are shown multiple times
 
 ## 6. Improvement ideas for the future
 
@@ -49,8 +51,6 @@ Requires .NET 4.5
 - Show feed by category logic could be improved
 - Files that application use could be located elsewhere
 - General optimization for handling api queries
-- User should not be allowed to be added to same category multiple times
-  * if user is the same category multiple times all tweets by that user are shown multiple times
 
 ## 7. Time spent on the project
 
