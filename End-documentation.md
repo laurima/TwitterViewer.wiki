@@ -72,6 +72,6 @@ Requires .NET 4.5
 
 ### Points
 
-- Sami 30
-- Lauri 29
-- Total 59
+- Sami: 30
+- Lauri: 29
+- Total: 59
