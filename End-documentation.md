@@ -15,6 +15,8 @@ Requires .NET 4.5
 
 ### Unimplemented features
 
+-
+
 ### Architecture
 
 - Application is based on three layer architecture. (UI, BL, DB)
@@ -29,6 +31,8 @@ Requires .NET 4.5
 - Twitter api limits creates unsolved border conditions for using the application (Listing followed users with their screennames and profile pictures)
 
 ## 3. Screenshots
+
+-
 
 ## 4. Required files
 
