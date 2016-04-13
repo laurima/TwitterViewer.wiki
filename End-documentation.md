@@ -6,19 +6,18 @@ Requires .NET 4.5
 
 ### Features
 
-- Login to program with own twitter account
+- Login to application with own twitter account
 - View twitter homeline feed
 - View tweets by specific user from followed users list
-
-### Unimplemented features
-
 - Add and remove categories
 - Sort followed accounts to categories
 - View twitter feed based on categories
 
+### Unimplemented features
+
 ### Architecture
 
-- Application uses three layer architecture. (UI, BL, DB)
+- Application is based on three layer architecture. (UI, BL, DB)
 
 ### External libraries
 
@@ -26,6 +25,7 @@ Requires .NET 4.5
 - Newtonsoft's Json.NET library (to serialize and deserialize JSON files).
 
 ### Nonfunctional requirements and border conditions
+
 - Twitter api limits creates unsolved border conditions for using the application (Listing followed users with their screennames and profile pictures)
 
 ## 3. Screenshots
@@ -45,9 +45,9 @@ Requires .NET 4.5
 
 ## 7. Time spent on the project
 
-- Sami: ~40 hours
-- Lauri: ~40 hours
-- Total: ~80 hours
+- Sami: ~50 hours
+- Lauri: ~50 hours
+- Total: ~100 hours
 
 ## 8. Learnings and challenges
 
