@@ -15,7 +15,7 @@ Requires .NET 4.5
 
 ### Unimplemented features
 
--
+- Currently none. Everything from specifications are implemented
 
 ### Architecture
 
